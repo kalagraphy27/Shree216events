@@ -1,6 +1,6 @@
 'use client';
 import Faq from '../components/Faq';
-import Footer from '../components/footer';
+import Footer from '../components/Footer';
 import LiveOps from '../components/LiveOps';
 import Navbar from '../components/Navbar';
 import { useEffect, useRef, useState } from 'react';
