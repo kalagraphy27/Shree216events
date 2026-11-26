@@ -76,11 +76,11 @@ export default function LiveOps() {
     <section className="ops">
       <div className="ops-in">
         <div className="ops-left">
-          <div className="eq" aria-hidden="true">
+          {/* <div className="eq" aria-hidden="true">
             {Array.from({ length: 6 }).map((_, i) => (
               <b key={i} style={{ animationDelay: `${i * 0.18}s`, animationDuration: `${1.4 + (i % 3) * 0.35}s` }} />
             ))}
-          </div>
+          </div> */}
           <span className="why-tag">On-Ground Operations</span>
           <h2>Active field teams across Mumbai region.</h2>
           <p className="ops-lead">Our promotional staff and supervisors operate across major commercial hubs, shopping malls, exhibition centers, and high-footfall venues.</p>

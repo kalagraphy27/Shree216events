@@ -37,8 +37,8 @@ const cards = [
 const items = [
   {
     tag: 'Brand Promoters',
-    title: 'Brand Promoters & Ambassadors',
-    text: 'Articulate, trained brand ambassadors and promoters who represent your brand vision during activations, product launches, and high-visibility campaigns.',
+    title: 'Brand Promoters ',
+    text: 'Articulate, promoters who represent your brand vision during activations, product launches, and high-visibility campaigns.',
     meta: [['Mumbai Wide', 'Coverage'], ['Short / Long Term', 'Contracts']],
     img: '/img1.jpeg',
   },
@@ -60,7 +60,7 @@ const items = [
     tag: 'Event & Exhibition',
     title: 'Hostesses, Registration & Event Staff',
     text: 'Professional hostesses, registration coordinators, ushers, exhibition promoters, and team leaders for corporate events and trade shows.',
-    meta: [['Professional', 'Grooming'], ['Turnkey', 'Coordination']],
+    meta: [['Professional', 'Grooming'], ['Ready & operational', 'Coordination']],
     img: '/img4.jpeg',
   },
 ];
@@ -99,8 +99,8 @@ const glass = [
 
 const services = [
   'Brand Promoters', 'Sales Promoters', 'Product Sampling Staff', 'Event Hostesses', 'Exhibition Staff',
-  'Registration Staff', 'Mall Promoters', 'Roadshow Staff', 'Ushering Staff', 'Flier Distribution Staff',
-  'Field Supervisors', 'Team Leaders', 'Mystery Shoppers', 'Audit Staff', 'In-Store Promoters',
+  'Registration Staff', 'Mall Promoters', 'Roadshow Staff', , 'Flier Distribution Staff',
+  'Field Supervisors', 'Team Leaders', , 'In-Store Promoters',
 ];
 
 const COLS = 9;
@@ -236,13 +236,12 @@ export default function Home() {
             Shree216events supplies trained brand promoters, sales promoters, hostesses, product sampling staff, and event manpower for corporate activations, exhibitions, and retail campaigns in Mumbai, Navi Mumbai, and Thane.
           </p>
           <div className="hero-cta">
-            <a className="b b1" href="#contact">Get a Quote</a>
-            <a className="b b2" href="https://wa.me/917355512496" target="_blank" rel="noopener noreferrer">
+            <a className="b b2" href="https://wa.me/919307983192" target="_blank" rel="noopener noreferrer">
               WhatsApp Direct <span>→</span>
             </a>
           </div>
           <div className="stats">
-            <div><b>10K+</b><span>Field staff deployed</span></div>
+            <div><b>5K+</b><span>Field staff deployed</span></div>
             <div><b>100%</b><span>Punctuality guarantee</span></div>
             <div><b>3 Regions</b><span>Mumbai · Navi Mumbai · Thane</span></div>
           </div>
@@ -255,11 +254,11 @@ export default function Home() {
 
  <section className="why " id="about">
       <div className="why-in">
-        <div className="pix" aria-hidden="true">
+        {/* <div className="pix" aria-hidden="true">
           {Array.from({ length: 16 }).map((_, i) => (
             <i key={i} style={{ animationDelay: `${((i * 7) % 16) * 0.12}s` }} />
           ))}
-        </div>
+        </div> */}
         <span className="why-tag">Why Shree216events</span>
         <h2>Professional event staffing<br />&amp; promotional manpower.</h2>
 
@@ -277,11 +276,11 @@ export default function Home() {
 
     <section className="cats" id="services">
       <div className="cats-in">
-        <div className="walk" aria-hidden="true">
+        {/* <div className="walk" aria-hidden="true">
           {Array.from({ length: 12 }).map((_, i) => (
             <i key={i} style={{ animationDelay: `${i * 0.1}s` }} />
           ))}
-        </div>
+        </div> */}
         <span className="why-tag">Manpower Categories</span>
 
         <div className="cats-head">
@@ -311,7 +310,7 @@ export default function Home() {
 
     <section className="proc" id="process">
       <div className="proc-in">
-        <div className="glass" aria-hidden="true">
+        {/* <div className="glass" aria-hidden="true">
           {glass.map((r, i) => (
             <div className="grow" key={i}>
               {Array.from({ length: r.n }).map((_, j) => (
@@ -319,7 +318,7 @@ export default function Home() {
               ))}
             </div>
           ))}
-        </div>
+        </div> */}
         <span className="why-tag">Process</span>
         <h2>From campaign brief<br />to on-ground execution.</h2>
 
@@ -340,15 +339,15 @@ export default function Home() {
     </section>
     <section className="scope">
       <div className="scope-in">
-        <div className="mosaic" aria-hidden="true">
+        {/* <div className="mosaic" aria-hidden="true">
           {Array.from({ length: COLS * ROWS }).map((_, i) => {
             const c = i % COLS;
             const r = Math.floor(i / COLS);
             return <i key={i} style={{ animationDelay: `${(c + r) * 0.12}s` }} />;
           })}
-        </div>
+        </div> */}
         <span className="why-tag">Service Scope</span>
-        <h2>15 specialized promotional<br />&amp; event staffing services.</h2>
+        <h2>Specialized promotional<br />&amp; event staffing services.</h2>
         <p className="scope-lead">
           Our key service categories cover the full campaign lifecycle: brand promoters and sales promoters for product launches and retail activations, product sampling staff for trial campaigns, and event hostesses, registration teams and exhibition staff for conferences and trade shows. Every service below is delivered across Mumbai, Navi Mumbai, and Thane by supervised, deployment-ready field teams.
         </p>
@@ -356,23 +355,23 @@ export default function Home() {
         <div className="scope-grid">
           {services.map((s, i) => (
             <div className="svc" key={s}>
-              <span>0{i + 1}</span>
+              {/* <span>0{i + 1}</span> */}
               <b>{s}</b>
             </div>
           ))}
         </div>
 
-        <div className="policy">
+        {/* <div className="policy">
           <div>
             <span className="pol-tag">Strict Agency Scope Policy</span>
             <h3>Promotional &amp; Event Manpower Specialist Agency</h3>
             <p>Shree216events exclusively provides short-term promotional staff, brand promoters, event hostesses, sampling teams, and field execution personnel. We do NOT provide permanent HR recruitment, corporate office staffing, or security services.</p>
           </div>
           <a className="pol-btn" href="#services">View Full Services →</a>
-        </div>
+        </div> */}
       </div>
     </section>
-     <section className="exc" ref={ref}>
+     {/* <section className="exc" ref={ref}>
       <div className="exc-in">
         <span className="why-tag">Operational Excellence</span>
         <h2>Structured Execution.<br />Flawless On-Ground Delivery.</h2>
@@ -415,13 +414,13 @@ export default function Home() {
           </div>
         </div>
       </div>
-    </section>
-      <section className="mq" aria-label="Services and areas we cover">
+    </section> */}
+      {/* <section className="mq" aria-label="Services and areas we cover">
       <Row items={supportServices} dir="to-left" tone="dark" />
       <Row items={areas} dir="to-right" tone="light" />
-    </section>
-    <LiveOps />
-    <Faq />
+    </section> */}
+    {/* <LiveOps /> */}
+    {/* <Faq /> */}
     <Footer />
     </>
   );

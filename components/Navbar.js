@@ -10,7 +10,7 @@ const LINKS = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
   { href: '/about', label: 'About' },
-  { href: '/contact', label: 'Contact' },
+  { href: '#footer-contact', label: 'Contact' },
 ];
 
 export default function Navbar() {
@@ -21,6 +21,7 @@ export default function Navbar() {
   const [state, setState] = useState(isHome ? 'show' : 'hide'); // 'show' | 'out' | 'hide'
   const [run, setRun] = useState(0);
   const [open, setOpen] = useState(false);
+    const [scrolled, setScrolled] = useState(false);
   const timers = useRef([]);
 
   const schedule = useCallback(() => {
@@ -55,6 +56,13 @@ export default function Navbar() {
     };
   }, []);
 
+    useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   const close = () => setOpen(false);
 
   return (
@@ -70,25 +78,25 @@ export default function Navbar() {
 
       {open && <div className="m-scrim" onClick={close} aria-hidden="true" />}
 
-      <nav className={open ? 'is-open' : ''}>
+     <nav className={`${open ? 'is-open' : ''} ${scrolled ? 'is-scrolled' : ''}`}>
         <button
           className="logo"
           id="logo"
-          aria-label="Deploymo home"
+          aria-label="shree216events home"
           onClick={() => { close(); play(); }}
         >
-          {/* <span className="mark">S<i>E</i></span> */}
           <span className="brand">shree216events</span>
         </button>
 
-        <div className="links">
+       
+
+           <div className="links">
           {LINKS.map((l) => (
-            <a key={l.label} href={l.href}>{l.label}</a>
+            <a key={l.label} href={l.href} className={pathname === l.href ? 'is-active' : ''}>{l.label}</a>
           ))}
         </div>
 
         <div className="nav-right">
-          <a className="btn-s" href="/contact">Get a Quote</a>
           <button
             className={`burger${open ? ' on' : ''}`}
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -100,11 +108,10 @@ export default function Navbar() {
           </button>
         </div>
 
-        <div id="m-menu" className={`m-menu${open ? ' open' : ''}`}>
+             <div id="m-menu" className={`m-menu${open ? ' open' : ''}`}>
           {LINKS.map((l) => (
-            <a key={l.label} href={l.href} onClick={close}>{l.label}</a>
+            <a key={l.label} href={l.href} className={pathname === l.href ? 'is-active' : ''} onClick={close}>{l.label}</a>
           ))}
-          <a className="m-cta" href="/contact" onClick={close}>Get a Quote</a>
         </div>
       </nav>
     </>

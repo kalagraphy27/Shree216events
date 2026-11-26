@@ -21,7 +21,7 @@ const groups = [
   {
     title: 'Event & Exhibition Staffing',
     text: 'Professional hostesses, registration executives, ushers, and exhibition staff for B2B expos. Supplied for conferences, trade shows, and corporate events throughout Mumbai and Thane.',
-    items: ['Event Hostesses', 'Exhibition Staff', 'Registration Staff', 'Ushering Staff'],
+    items: ['Event Hostesses', 'Exhibition Staff', 'Registration Staff', ],
     clients: 'Event Organizers, Corporate Agencies, and Trade Shows.',
   },
   {
@@ -30,12 +30,12 @@ const groups = [
     items: ['Field Supervisors', 'Team Leaders'],
     clients: 'Marketing Agencies and Multi-Location Campaign Managers.',
   },
-  {
-    title: 'Retail Compliance & Audits',
-    text: 'Discreet mystery shoppers and audit staff to measure product placement, store pitch, and compliance. Standardised audit formats for retail chains operating in Mumbai, Navi Mumbai, and Thane.',
-    items: ['Mystery Shoppers', 'Audit Staff'],
-    clients: 'Franchise Owners, Retail Chains, and Quality Assurance Teams.',
-  },
+  // {
+  //   title: 'Retail Compliance & Audits',
+  //   text: 'Discreet mystery shoppers and audit staff to measure product placement, store pitch, and compliance. Standardised audit formats for retail chains operating in Mumbai, Navi Mumbai, and Thane.',
+  //   items: ['Mystery Shoppers', 'Audit Staff'],
+  //   clients: 'Franchise Owners, Retail Chains, and Quality Assurance Teams.',
+  // },
 ];
 
 const faqs = [
@@ -95,7 +95,7 @@ export default function ServicesPage() {
 
        <section className="core" id="core-services">
       <div className="core-in">
-        <h2>Our 15 Core Services</h2>
+        <h2>Our Services</h2>
         <span className="core-sub">Strictly Focused Scope</span>
 
         <div className="core-grid">
@@ -119,7 +119,7 @@ export default function ServicesPage() {
           ))}
         </div>
       </div>
-      <section className="acc" id="faq">
+      {/* <section className="acc" id="faq">
       <div className="acc-in">
         <span className="why-tag">FAQ</span>
         <h2>Frequently Asked Questions</h2>
@@ -153,7 +153,7 @@ export default function ServicesPage() {
           })}
         </div>
       </div>
-    </section>
+    </section> */}
     </section>
         
       </main>
